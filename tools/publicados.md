@@ -1,0 +1,6 @@
+# Temas já publicados (atualizar a cada postagem)
+- 2026-12-08: v01 (carrossel + story)
+- 2026-12-09: v02 mito-verdade [escuro/contours/left] (carrossel 18205390390349673 + story 18119093069271254)
+- 2026-12-09 (2ª postagem do dia): v03 checklist [claro/grid/left] (carrossel 18474967132191179 + story 18205828540344842)
+- 2026-12-10: v04 erros [coral/stripes/center] (carrossel 18255475459312084 + story 17986157102912209)
+- 2026-12-11: v05 processo [azul/rings/card] (carrossel 18137509024773836 + story 18362778814223787)
