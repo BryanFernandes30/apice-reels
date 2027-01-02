@@ -1,0 +1,16 @@
+{
+ "template": "template-trilha.html",
+ "palette": "lavanda",
+ "stops": [
+  {"alt": 0, "hold": 2.4, "title": "Vai criar seu site?<br><span class='acc'>Leve 3 coisas</span><br>para a conversa", "sub": "O começo do caminho até o seu site."},
+  {"alt": 650, "hold": 2.9, "title": "1. O que você faz", "sub": "Seus serviços, em poucas palavras.",
+   "mock": {"type": "checklist", "title": "Para levar", "items": ["O que você oferece", "Para quem oferece", "O que te diferencia"]}},
+  {"alt": 1300, "hold": 2.9, "title": "2. Quem é seu cliente", "sub": "Como ele procura e o que quer saber.",
+   "mock": {"type": "search", "query": "orçamento perto de mim", "result": "Sua Empresa | Peça seu orçamento"}},
+  {"alt": 1950, "hold": 2.9, "title": "3. Como chamar você", "sub": "WhatsApp e contato sempre à vista.",
+   "mock": {"type": "chat", "ask": "Oi! Vi o site de vocês. Posso pedir um orçamento?", "reply": "Pode sim! Me conta o que você precisa."}},
+  {"alt": 2450, "hold": 2.9, "title": "Aí é com a Ápice", "sub": "Site sob medida, pronto para o celular.",
+   "mock": {"type": "site", "headline": "Seus serviços, claros logo de cara.", "button": "Chamar no WhatsApp"}},
+  {"alt": 2750, "hold": 4.5, "title": "Da conversa<br>ao <span class='acc'>seu site.</span>", "sub": "Sites sob medida, hospedagem, suporte e relatório mensal.", "cta": "Chamar no WhatsApp", "phone": "(11) 91094-6968", "handle": "@apice.studioweb"}
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "template": "template-trilha.html",
+ "stops": [
+  {
+   "alt": 0,
+   "hold": 2.4,
+   "title": "Seu cliente <span class='acc'>procura.</span><br>Ele te acha?",
+   "sub": "Veja o caminho que ele faz até chamar você."
+  },
+  {
+   "alt": 640,
+   "hold": 3.0,
+   "title": "Pesquisa no Google",
+   "sub": "SEO para aparecer quando procuram o que você faz.",
+   "mock": {
+    "type": "search",
+    "query": "eletricista em santana",
+    "result": "Eletricista em Santana | Sua Empresa"
+   }
+  },
+  {
+   "alt": 1290,
+   "hold": 3.0,
+   "title": "Encontra seu site",
+   "sub": "Rápido no celular, com seus serviços claros.",
+   "mock": {
+    "type": "site",
+    "headline": "Serviço bem feito, do jeito certo."
+   }
+  },
+  {
+   "alt": 1930,
+   "hold": 3.0,
+   "title": "Chama no WhatsApp",
+   "sub": "Botão à vista, sem o cliente precisar procurar.",
+   "mock": {
+    "type": "chat",
+    "ask": "Olá! Vi o site de vocês. Fazem orçamento?",
+    "reply": "Fazemos sim! Me conta o que você precisa."
+   }
+  },
+  {
+   "alt": 2540,
+   "hold": 3.0,
+   "title": "Você acompanha",
+   "sub": "Relatório todo mês: quem visitou e quem chamou.",
+   "mock": {
+    "type": "report",
+    "title": "Relatório do mês",
+    "rows": [
+     [
+      "Visitas no site",
+      82
+     ],
+     [
+      "Vindas do Google",
+      64
+     ],
+     [
+      "Cliques no WhatsApp",
+      46
+     ]
+    ]
+   }
+  },
+  {
+   "alt": 2903,
+   "hold": 4.5,
+   "title": "Do Google<br>ao <span class='acc'>WhatsApp.</span>",
+   "sub": "Sites sob medida, SEO, hospedagem, suporte e relatório mensal.",
+   "cta": "Chamar no WhatsApp",
+   "phone": "(11) 91094-6968",
+   "handle": "@apice.studioweb"
+  }
+ ]
+}

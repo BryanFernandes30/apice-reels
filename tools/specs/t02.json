@@ -1,0 +1,16 @@
+{
+ "template": "template-trilha.html",
+ "palette": "menta",
+ "stops": [
+  {"alt": 0, "hold": 2.4, "title": "Do <span class='acc'>primeiro contato</span><br>ao site no ar", "sub": "O caminho da sua ideia até um site seu."},
+  {"alt": 600, "hold": 2.9, "title": "A conversa", "sub": "Entendemos o seu negócio antes de criar.",
+   "mock": {"type": "chat", "ask": "Quero um site para a minha empresa.", "reply": "Vamos entender o que ela precisa."}},
+  {"alt": 1250, "hold": 2.9, "title": "Site sob medida", "sub": "Pensado para o seu cliente e para o celular.",
+   "mock": {"type": "site", "headline": "Seus serviços, claros logo de cara.", "button": "Chamar no WhatsApp"}},
+  {"alt": 1900, "hold": 3.0, "title": "Publicação", "sub": "Seu site vai ao ar, com hospedagem cuidada.",
+   "mock": {"type": "checklist", "title": "Antes de ir ao ar", "items": ["Pronto para o celular", "Pensado para o Google", "Hospedagem configurada"]}},
+  {"alt": 2450, "hold": 2.9, "title": "Acompanhamento", "sub": "Suporte e relatório mensal depois do ar.",
+   "mock": {"type": "report", "title": "Relatório do mês", "rows": [["Visitas no site", 70], ["Vindas do Google", 52], ["Cliques no WhatsApp", 38]]}},
+  {"alt": 2800, "hold": 4.5, "title": "Do zero<br>ao <span class='acc'>seu site.</span>", "sub": "Sites sob medida, hospedagem, suporte e relatório mensal.", "cta": "Chamar no WhatsApp", "phone": "(11) 91094-6968", "handle": "@apice.studioweb"}
+ ]
+}
